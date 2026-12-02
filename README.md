@@ -18,7 +18,7 @@ Registrar a evolução prática nos estudos de Java, aplicando conceitos fundame
 | [Lista de Exercícios 06](https://unijorge.instructure.com/courses/52647/assignments/164066) | Generalização e Herança. | ✅ Concluída |
 | [Lista de Exercícios 07](https://unijorge.instructure.com/courses/52647/assignments/164193) | Lista de exercícios de POO. | ✅ Concluída |
 | [Lista de Revisão AV1](https://unijorge.instructure.com/courses/52647/assignments/161761) | Exercícios de revisão para avaliação. | ✅ Concluída |
-| [Lista de Revisão AV2](https://unijorge.instructure.com/courses/52647/assignments/164332) | Exercícios de revisão para avaliação. | ⏳ Pendente |
+| [Lista de Revisão AV2](https://unijorge.instructure.com/courses/52647/assignments/164332) | Exercícios de revisão para avaliação. | ✅ Concluída |
 
 ### 2. Exercícios em sala de aula
 
@@ -42,6 +42,7 @@ Registrar a evolução prática nos estudos de Java, aplicando conceitos fundame
 - [Acessar arquivos da Lista de Exercícios 07](https://github.com/Icaro230307/Atividades-POO/tree/main/Lista%20de%20Exerc%C3%ADcio%207/Pessoa/src)
 - [Acessar arquivos do Exercício Slide Aula 2](https://github.com/Icaro230307/Atividades-POO/tree/main/Lista%20de%20Exerc%C3%ADcio%20-%20Ponto%20e%20C%C3%ADrculo/ListaExercicio/src)
 - [Acessar arquivos da Lista de Revisão AV1](https://github.com/Icaro230307/Atividades-POO/blob/main/Lista%20de%20Revis%C3%A3o%20AV1.pdf)
+- [Acessar arquivos da Lista de Revisão AV2](https://github.com/Icaro230307/Atividades-POO/blob/main/Lista%20de%20Revis%C3%A3o%20AV2%20%E2%80%93%20Programa%C3%A7%C3%A3o%20Orientada%20a%20Objetos.pdf)
 
 ## 🛠️ Tecnologias utilizadas
 

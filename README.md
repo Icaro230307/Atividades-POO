@@ -25,7 +25,7 @@ Registrar a evolução prática nos estudos de Java, aplicando conceitos fundame
 | Atividade | Descrição | Status |
 |---|---|---|
 | [Exercício Slide Aula 2](https://unijorge.instructure.com/courses/52647/assignments/161404) | Exercícios propostos durante a aula. | ✅ Concluída |
-| [Exercícios - Herança e Polimorfismo](https://unijorge.instructure.com/courses/52647/assignments/164194) | Prática de herança e polimorfismo em Java. | ⏳ Pendente |
+| [Exercícios - Herança e Polimorfismo](https://unijorge.instructure.com/courses/52647/assignments/164194) | Prática de herança e polimorfismo em Java. | ✅ Concluída |
 | [Exercício  Polimorfismo](https://unijorge.instructure.com/courses/52647/assignments/164195) | Aplicação dos conceitos de polimorfismo. | ⏳ Pendente |
 
 ### 3. Projetos
@@ -43,6 +43,7 @@ Registrar a evolução prática nos estudos de Java, aplicando conceitos fundame
 - [Acessar arquivos do Exercício Slide Aula 2](https://github.com/Icaro230307/Atividades-POO/tree/main/Lista%20de%20Exerc%C3%ADcio%20-%20Ponto%20e%20C%C3%ADrculo/ListaExercicio/src)
 - [Acessar arquivos da Lista de Revisão AV1](https://github.com/Icaro230307/Atividades-POO/blob/main/Lista%20de%20Revis%C3%A3o%20AV1.pdf)
 - [Acessar arquivos da Lista de Revisão AV2](https://github.com/Icaro230307/Atividades-POO/blob/main/Lista%20de%20Revis%C3%A3o%20AV2%20%E2%80%93%20Programa%C3%A7%C3%A3o%20Orientada%20a%20Objetos.pdf)
+- [Acessar arquivos dos Exercícios - Herança e Polimorfismo](https://github.com/Icaro230307/Atividades-POO/tree/main/ExercicioReancaPolimorfismo/HerancaPolimorfismo)
 
 ## 🛠️ Tecnologias utilizadas
 

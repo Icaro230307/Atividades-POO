@@ -28,11 +28,6 @@ Registrar a evolução prática nos estudos de Java, aplicando conceitos fundame
 | [Exercícios - Herança e Polimorfismo](https://unijorge.instructure.com/courses/52647/assignments/164194) | Prática de herança e polimorfismo em Java. | ✅ Concluída |
 | [Exercício  Polimorfismo](https://unijorge.instructure.com/courses/52647/assignments/164195) | Aplicação dos conceitos de polimorfismo. | ✅ Concluída |
 
-### 3. Projetos
-
-| Atividade | Descrição | Status |
-|---|---|---|
-| [Projeto de Extensão Urna Cidadã](https://unijorge.instructure.com/courses/52647/assignments/161723) | Desenvolvimento de um sistema de votação utilizando Java e POO. | 🔄 Em desenvolvimento |
 
 📂 Arquivos das Atividades
 
